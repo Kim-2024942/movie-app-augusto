@@ -1,0 +1,226 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* App container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #222;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo and title */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 50px;
+}
+
+.app-title {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Navigation links */
+.header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.header nav a:hover {
+  color: #ff6347;
+}
+
+.header nav a.active {
+  color: #ff6347;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  text-align: center;
+  background-color: #222;
+  color: #fff;
+  margin-top: auto;
+}
+
+/* Sections */
+.section {
+  padding: 20px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.filters select {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Movie List */
+.movie-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.movie-card {
+  width: 200px;
+  background-color: #f8f8f8;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movie-card p {
+  text-align: center;
+  padding: 10px 5px;
+  font-weight: bold;
+}
+
+.movie-card button {
+  width: calc(100% - 20px);
+  margin: 0 10px 10px 10px;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #ff6347;
+  color: #fff;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.movie-card button:hover {
+  background-color: #e5533d;
+}
+
+/* Movie Details */
+.movie-details {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.movie-details img {
+  border-radius: 10px;
+}
+
+.movie-info {
+  max-width: 600px;
+}
+
+.movie-info h2 {
+  margin-bottom: 10px;
+}
+
+.movie-info p {
+  margin-bottom: 8px;
+}
+
+/* Feedback form */
+.feedback-form {
+  margin-top: 20px;
+}
+
+.feedback-form textarea,
+.feedback-form input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.feedback-form button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #ff6347;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.feedback-form button:hover {
+  background-color: #e5533d;
+}
+
+/* Related movies */
+.related-movies {
+  margin-top: 30px;
+}
+
+.related-movies h3 {
+  margin-bottom: 10px;
+}
+
+.related-movies img {
+  width: 150px;
+  height: 225px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.2s;
+}
+
+.related-movies img:hover {
+  transform: translateY(-5px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .movie-details {
+    flex-direction: column;
+    align-items: center;
+  }
+  .movie-info {
+    max-width: 100%;
+  }
+  .filters {
+    flex-direction: column;
+  }
+}
